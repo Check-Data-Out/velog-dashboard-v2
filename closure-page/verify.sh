@@ -55,6 +55,10 @@ expect_file() { # 경로 파일 Content-Type
 
 echo "# 안내 페이지"
 expect_file / index.html "text/html; charset=utf-8"
+[ "$(header Cache-Control)" = "no-cache" ]
+report $? "/ 는 매번 새로 확인 (받은 값 $(header Cache-Control))"
+[ "$(header Server)" = "nginx" ]
+report $? "nginx 버전을 보이지 않음 (받은 값 $(header Server))"
 for name in vd_session access_token refresh_token; do
   header Set-Cookie | grep -qxF "$name=; Domain=$HOST; Path=/; Max-Age=0; Secure; HttpOnly; SameSite=Lax"
   report $? "/ 가 $name 쿠키를 지움"
