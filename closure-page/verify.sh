@@ -30,7 +30,8 @@ request() { # 메서드 주소 [curl 옵션...]
   local verb=(-X "$method")
   [ "$method" = GET ] && verb=()
   : > "$TMP/body"
-  STATUS=$("${CURL[@]}" ${verb[@]+"${verb[@]}"} "$@" -D "$TMP/raw" -o "$TMP/body" -w '%{http_code}' "$url")
+  STATUS=$("${CURL[@]}" ${verb[@]+"${verb[@]}"} "$@" -D "$TMP/raw" -o "$TMP/body" -w '%{http_code}' "$url") ||
+    STATUS="$STATUS, 전송 실패" # 상태 코드를 받았어도 본문이 끊겼으면 실패로 봅니다.
   tr -d '\r' < "$TMP/raw" > "$TMP/head"
 }
 

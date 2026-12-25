@@ -16,7 +16,9 @@
 
 서버에서 이 폴더로 이동해 실행합니다. nginx 설정이 `/etc/nginx/sites-available/default`에 있고 certbot으로 인증서를 받은 Ubuntu 서버를 기준으로 합니다.
 
-먼저 `sudo nginx -T`로 지금 설정의 `listen`, `server_name`, 인증서 경로가 `velog-dashboard.conf`와 같은지 확인합니다. 다르면 서버의 값에 맞춥니다.
+뉴스레터 예약 발송을 모두 끈 뒤에 설치합니다. 설치한 뒤에는 수신거부 요청에 성공으로 답하기만 하고 구독 상태를 바꾸지 않습니다.
+
+그다음 `sudo nginx -T`로 지금 설정의 `listen`, `server_name`, 인증서 경로가 `velog-dashboard.conf`와 같은지 확인합니다. 다르면 서버의 값에 맞춥니다.
 
 ```shell
 # 1. 지금 설정을 백업합니다. sites-enabled 에 두면 함께 읽히므로 sites-available 에 둡니다.
