@@ -8,9 +8,10 @@
 
 > 해당 레포는 총 4개의 레포를 통합해서 공개하는 레포입니다.
 > **`Velog Dashboard Project`**, velog의 모든 게시글, 통계 데이터를 한 눈에 편하게 확인하기
-> ***https://velog-dashboard.kro.kr***
+> **Velog Dashboard의 서비스 종료 시각은 2026년 12월 31일 밤 11시입니다.** 조회수 통계는 velog의 [내 통계](https://velog.io/stats)에서 확인해 주시기 바랍니다.
 
-![서비스메타이미지](https://velog-dashboard.kro.kr/opengraph-image.png)
+저장된 최근 6개월치 통계의 파일 요청은 2027년 1월 5일 낮 12시까지 hyeon.wo.dev@gmail.com으로 받습니다. 가입하신 이메일 주소에서 보내 주시고 본문에 velog 아이디를 적어 주시면 됩니다. 마감 뒤에는 새로 요청하셔도 보내 드릴 수 없습니다.
+
 ![서비스예시이미지1](https://velog.velcdn.com/images/qlgks1/post/d2e824ed-2d25-4292-83ac-167efb2af50f/image.png)
 ![서비스예시이미지2](https://velog.velcdn.com/images/qlgks1/post/3be989a6-b3a1-4a69-bd3d-e0f29fdd7d45/image.png)
 ![서비스예시이미지3](https://velog.velcdn.com/images/qlgks1/post/c6e7d0f1-0c43-481a-9965-53a29e4a7e70/image.png)
@@ -18,6 +19,8 @@
 ---
 
 ## 1. HOW TO USE
+
+> 아래는 서비스 운영 당시의 사용 방법입니다. 2026년 12월 31일 밤 11시부터는 로그인할 수 없으며, 종료 뒤에는 저희 사이트에서 velog 토큰 입력을 요구하지 않습니다.
 
 - **_[velog dashboard v2](https://velog.io/@qlgks1/velog-dashboard-v2-%EB%B2%A0%ED%83%80-%EC%98%A4%ED%94%88-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EA%B5%AC%EC%9D%B8)_** 글에서 그림과 같이 사용법을 확인할 수 있습니다.
 
