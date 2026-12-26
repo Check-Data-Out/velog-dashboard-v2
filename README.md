@@ -10,7 +10,7 @@
 > **`Velog Dashboard Project`**, velog의 모든 게시글, 통계 데이터를 한 눈에 편하게 확인하기
 > **Velog Dashboard의 서비스 종료 시각은 2026년 12월 31일 밤 11시입니다.** 조회수 통계는 velog의 [내 통계](https://velog.io/stats)에서 확인해 주시기 바랍니다.
 
-저장된 최근 6개월치 통계의 파일 요청은 2027년 1월 5일 낮 12시까지 hyeon.wo.dev@gmail.com으로 받습니다. 가입하신 이메일 주소에서 보내 주시고 본문에 velog 아이디를 적어 주시면 됩니다. 마감 뒤에는 데이터가 삭제되어 새로 요청하셔도 보내 드릴 수 없습니다.
+저장된 최근 6개월치 통계의 파일 요청은 2027년 1월 5일 낮 12시까지 hyeon.wo.dev@gmail.com으로 받습니다. 가입하신 이메일 주소에서 보내 주시고 본문에 velog 아이디를 적어 주시면 됩니다. 마감 뒤에는 새로 요청하셔도 보내 드릴 수 없습니다.
 
 ![서비스예시이미지1](https://velog.velcdn.com/images/qlgks1/post/d2e824ed-2d25-4292-83ac-167efb2af50f/image.png)
 ![서비스예시이미지2](https://velog.velcdn.com/images/qlgks1/post/3be989a6-b3a1-4a69-bd3d-e0f29fdd7d45/image.png)
