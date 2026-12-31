@@ -12,6 +12,8 @@
 | `velog-dashboard.conf` | nginx 설정 |
 | `verify.sh` | 응답 확인 스크립트 |
 
+두 HTML 파일에는 화면에 쓰인 글자만 추린 Noto Sans KR(SIL Open Font License)이 들어 있습니다. 글을 고치면서 새로 넣은 글자는 기기의 기본 글꼴로 보입니다.
+
 ## 설치
 
 서버에서 이 폴더로 이동해 실행합니다. nginx 설정이 `/etc/nginx/sites-available/default`에 있고 certbot으로 인증서를 받은 Ubuntu 서버를 기준으로 합니다.
