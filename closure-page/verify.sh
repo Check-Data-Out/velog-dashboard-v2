@@ -67,7 +67,9 @@ done
 report $? "/ 의 Set-Cookie 는 세 줄"
 ! grep -qiE '<(input|textarea|form|script)|id=["'\'']?(access|refresh)\b' "$TMP/body"
 report $? "/ 에 입력칸, 스크립트, id access 와 refresh 가 없음"
-! grep -qiE 'src=|<link[^>]+href=["'\'']?(https?:)?//|url\(|@import' "$TMP/body"
+# 같은 사이트의 파일(src="/...")과 페이지 안에 넣은 글꼴(url(data:...))만 빼고 봅니다.
+! sed -E 's#src="/[^/"][^"]*"##g; s#url\(data:[^)]*\)##g' "$TMP/body" |
+  grep -qiE 'src=|<link[^>]+href=["'\'']?(https?:)?//|url\(|@import'
 report $? "/ 가 다른 곳에서 파일을 불러오지 않음"
 for link in https://velog.io/stats https://github.com/Check-Data-Out/velog-dashboard-v2 mailto:hyeon.wo.dev@gmail.com; do
   grep -qF "href=\"$link\"" "$TMP/body"
